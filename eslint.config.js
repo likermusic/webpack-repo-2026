@@ -18,6 +18,8 @@ export default defineConfig([
       "no-console": "error",
       eqeqeq: "error",
       "no-undef": "warn",
+      semi: "error",
+      "object-shorthand": "error",
     },
   },
 ]);

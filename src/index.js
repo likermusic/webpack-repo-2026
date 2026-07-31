@@ -23,7 +23,7 @@ function printData(data) {
   document.body.innerHTML += data;
 }
 
-printData("<h1 class='hello'>Hello world</h1>");
+// printData("<h1 class='hello'>Hello world</h1>");
 
 const testFn = () => {
   console.log("Test");
@@ -39,6 +39,8 @@ console.log(a);
 console.log(1 === 1);
 
 let c;
+
+const obj = { a };
 
 // for (index = 0; index < array.length; index++) {
 //   const element = array[index];
