@@ -69,9 +69,9 @@ console.log(444);
 [ ] Выполнить з 2 <br>
 [x] Выполнить з 3
 
-[Библиотека Redux](https://github.com/reduxjs/redux)
+![Библиотека Redux](https://github.com/reduxjs/redux)
 
-[Каптинка машины]("src/image.png")
+![Каптинка машины]("src/image.png")
 ---
 
 | Колонка 1 | Колонка 2 |
