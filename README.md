@@ -71,7 +71,7 @@ console.log(444);
 
 [Библиотека Redux](https://github.com/reduxjs/redux)
 
-[Каптинка машины]("src/image.png")`
+[Каптинка машины]("src/image.png")
 ---
 
 | Колонка 1 | Колонка 2 |
@@ -80,3 +80,7 @@ console.log(444);
 | 2rjyntyn  | 1кjyntyn  |
 
 [Badge](https://img.shields.io/badge/logo-javascript-blue?logo=javascript)
+
+---
+
+![JavaScript](https://img.shields.io/badge/logo-javascript-blue?logo=javascript&logoColor=f5f5f5)
